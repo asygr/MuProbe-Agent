@@ -11,7 +11,7 @@
 <p align="center">
   <a href="./README.md">简体中文</a> ·
   <a href="./README_EN.md">English</a> ·
-  <a href="https://github.com/muyang520/MuProbe-Agent/releases/latest">下载 v1.0.3</a> ·
+  <a href="https://github.com/muyang520/MuProbe-Agent/releases/latest">下载 v1.0.4</a> ·
   <a href="./docs/USER_GUIDE.md">使用手册</a> ·
   <a href="./FAQ.md">常见问题</a> ·
   <a href="./skills/">开源 Skills</a> ·
@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/muyang520/MuProbe-Agent/releases/latest"><img src="https://img.shields.io/badge/Release-v1.0.3-334155?style=flat-square" alt="Release v1.0.3" /></a>
+  <a href="https://github.com/muyang520/MuProbe-Agent/releases/latest"><img src="https://img.shields.io/badge/Release-v1.0.4-334155?style=flat-square" alt="Release v1.0.4" /></a>
   <img src="https://img.shields.io/badge/Platform-macOS%20%7C%20Windows%20%7C%20Linux-475569?style=flat-square" alt="Platforms" />
   <a href="./LICENSE"><img src="https://img.shields.io/badge/Skills%20License-MIT-64748B?style=flat-square" alt="MIT License" /></a>
 </p>
@@ -41,10 +41,11 @@
 
 | 模块 | 主要能力 |
 | :--- | :--- |
-| **真机同屏与设备管理** | 支持多台 Android 与越狱 iOS（Rootless / RootHide / Rootful，配套 `muprobe_agent`）60FPS 同屏操控，支持未越狱 iOS 免驱动 AirPlay 同屏（`MuAirPlay`）；内置截图、无损 MP4 录屏、APK 提包、越狱 iOS 内存砸壳（`cryptid=0`）及 `⌘⌥F` 无线 Frida 启动。 |
-| **全协议抓包引擎 (`MuProxy`)** | 同端口支持 HTTP / HTTPS MITM / HTTP2 / WebSocket 帧解析 / gRPC / SOCKS5 / HTTP3 降级；提供 20 种载荷视图、9 合 1 规则引擎（过滤、透传、屏蔽、正则重写、Map Local/Remote、断点改包、Hosts、弱网模拟）、自定义签发 CA 链（`.pem` / `mitmproxy-ca.pem`）热导入、本机进程归因与 A/B 报文差分。 |
-| **内置 JS 逆向浏览器** | 集成多标签原生 WebView、移动端 UA 切换、F12 全量网络请求捕获、6 类 JS Hook（Cookie / Storage / Eval / JSON / Crypto / Fetch·XHR·WebSocket）与调用链追踪、条件断点、交互式 REPL 及 MCP 自动化控制。 |
-| **多 Agent 配置中枢与协同工作台** | 统一管理 Claude Code、Codex、Antigravity CLI (`agy`)、DeepSeek Harness (`dsh`)、Gemini CLI、OpenCode、Kimi Code、Qoder、CodeBuddy、Cline、ZCode、WorkBuddy 等 21+ 款桌面与命令行客户端，并支持可扩展自定义 CLI 插件。支持单一供应源全池复用、官方账号额度查看、`仅软件内` 零污染隔离与 `全局终端` 备份还原、`:18099/mcp` 工具总线以及 Chat / 原生 PTY TUI 双模并行。 |
+| **Workbench V2 多标签工作台** | 支持多标签编辑组、伴随停靠（AI 助手与内置逆向浏览器并排协同）、标签固定（Pin）、底部编解码/日志面板、`⌘K / Ctrl+K` 全局命令面板与一键切换逆向场景预设。 |
+| **真机同屏与 iOS 工具箱** | 支持多台 Android 与越狱 iOS（Rootless / RootHide / Rootful，配套 `muprobe_agent`）60FPS 同屏操控，以及未越狱 iOS 免驱动 AirPlay 同屏（`MuAirPlay`）；全新 **iOS 工具箱** 聚合 USB 越狱检测与 16 款可更新越狱矩阵（iPhone 6 至新款与 iPad M2）、本地 IPA 签名、断点续接越狱与 Sileo OpenSSH 扫码引导、RootHide 环境下 Rootless `.deb` 流式日志一键转装，以及免 Frida 内存砸壳（`cryptid=0`）与 4 层魔改 Frida 无线启动（`⌘⌥F`）。 |
+| **全协议抓包引擎 (`MuProxy`)** | 同端口支持 HTTP / HTTPS MITM / HTTP2 / WebSocket 帧解析 / gRPC / SOCKS5 / HTTP3 降级；提供 20 种载荷视图、9 合 1 规则引擎（`*` 通配符过滤、透传、屏蔽、正则重写、Map Local/Remote、断点改包、Hosts、弱网模拟）、正序/倒序切换、自定义签发 CA 链（`.pem` / `mitmproxy-ca.pem`）热导入、本机进程归因与 A/B 报文差分。 |
+| **内置 JS 逆向浏览器** | 集成多标签原生 WebView、移动端 UA 切换、完整 Cookie 管理器与会话持久化、F12 全量网络请求捕获、6 类 JS Hook（Cookie / Storage / Eval / JSON / Crypto / Fetch·XHR·WebSocket）与调用链追踪、条件断点、交互式 REPL 及 7 个浏览器 MCP 工具。 |
+| **多 Agent 配置中枢与协同工作台** | 统一管理 Claude Code、Codex、Antigravity CLI (`agy`)、DeepSeek Harness (`dsh`，含 `$DSH_HOME/profiles` 扫描与内置 Web UI)、Gemini CLI、OpenCode、Kimi Code、Qoder、CodeBuddy、Cline、Grok Build、Pi、MiniMax Code、Copilot CLI 等 22 款桌面与命令行客户端，并支持可扩展自定义 CLI 插件。支持单一供应源全池复用、全量模型动态发现、四协议（OpenAI / Anthropic / Responses / Gemini）SSE 自动收流、官方账号额度查看、`仅软件内` 零污染隔离与 `全局终端` 无损备份还原、`:18099/mcp` 工具总线以及 Chat / 原生 PTY TUI 双模并行。 |
 | **编解码沙箱与加密云同步** | 提供固定三栏编解码工作台（85 种算子）、可运行 `curl → 21 语言代码`（15 秒本地沙箱执行或零依赖直接重放），以及基于 `AES-256-GCM` 的跨设备 1:1 加密云同步与可视化冲突决策。 |
 
 ---
