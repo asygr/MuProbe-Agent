@@ -11,7 +11,7 @@
 <p align="center">
   <a href="./README_EN.md">English</a> ·
   <a href="./README.md">简体中文</a> ·
-  <a href="https://github.com/muyang520/MuProbe-Agent/releases/latest">Download v1.0.3</a> ·
+  <a href="https://github.com/muyang520/MuProbe-Agent/releases/latest">Download v1.0.4</a> ·
   <a href="./docs/USER_GUIDE.md">User Guide (ZH)</a> ·
   <a href="./FAQ.md">FAQ</a> ·
   <a href="./skills/">Open-Source Skills</a> ·
@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/muyang520/MuProbe-Agent/releases/latest"><img src="https://img.shields.io/badge/Release-v1.0.3-334155?style=flat-square" alt="Release v1.0.3" /></a>
+  <a href="https://github.com/muyang520/MuProbe-Agent/releases/latest"><img src="https://img.shields.io/badge/Release-v1.0.4-334155?style=flat-square" alt="Release v1.0.4" /></a>
   <img src="https://img.shields.io/badge/Platform-macOS%20%7C%20Windows%20%7C%20Linux-475569?style=flat-square" alt="Platforms" />
   <a href="./LICENSE"><img src="https://img.shields.io/badge/Skills%20License-MIT-64748B?style=flat-square" alt="MIT License" /></a>
 </p>
@@ -39,10 +39,11 @@
 
 | Module | Capabilities |
 | :--- | :--- |
-| **Device Control & Mirroring** | 60FPS screen mirroring and control for Android and jailbroken iOS (Rootless / RootHide / Rootful via `muprobe_agent`), plus driverless AirPlay mirroring (`MuAirPlay`) for non-jailbroken iOS. Includes PNG screenshots, lossless MP4 recording, APK extraction, in-memory iOS decryption (`cryptid=0`), and `⌘⌥F` wireless Frida launch. |
-| **Full-Protocol Proxy (`MuProxy`)** | Single-port HTTP / HTTPS MITM / HTTP2 / WebSocket frame inspection / gRPC / SOCKS5 / HTTP3 downgrade. Offers 20 payload views, a 9-in-1 rule engine (filters, SSL passthrough, block, regex rewrite, Map Local/Remote, breakpoints, hosts, throttling), custom signing CA chain `.pem` hot-swap (`mitmproxy-ca.pem` compatible), local process attribution, and A/B packet diffing. |
-| **Embedded JS Reverse Browser** | Multi-tab native WebView with mobile UA switching, F12 full network capture, 6 JS Hook categories (Cookie / Storage / Eval / JSON / Crypto / Fetch·XHR·WebSocket) with stack traces, conditional breakpoints, interactive REPL, and MCP browser automation. |
-| **Multi-Agent AI Hub** | Unified provider and model management across 21+ CLI and desktop clients — including Claude Code, Codex, Antigravity CLI (`agy`), DeepSeek Harness (`dsh`), Gemini CLI, OpenCode, Kimi Code, Qoder, CodeBuddy, Cline, ZCode, and WorkBuddy — plus extensible custom CLI plugins. Supports shared provider pools, official account quota monitoring, non-invasive `In-App Only` isolation, backed-up `Global Terminal` sync, `:18099/mcp` tooling, and parallel Chat / PTY TUI tabs. |
+| **Workbench V2 Multi-Tab UI** | Multi-tab editor groups, Companion Dock (AI Assistant + Embedded Browser side-by-side), pinned tabs, bottom Codec/Log utility panel, `Cmd+K` / `Ctrl+K` Global Command Palette, and 1-click reverse-engineering scene presets. |
+| **Device Control & iOS Toolbox** | 60FPS screen mirroring and control for Android and jailbroken iOS (Rootless / RootHide / Rootful via `muprobe_agent`), plus driverless AirPlay mirroring (`MuAirPlay`) for non-jailbroken iOS. The **iOS Toolbox** bundles USB diagnostics, an updatable 16-tool jailbreak matrix (iPhone 6 to latest & iPad M2), local IPA signing, resumable OpenSSH/Sileo QR onboarding, live-log RootHide Rootless `.deb` conversion, zero-Frida in-memory decryption (`cryptid=0`), and 4-layer custom/renamed wireless Frida launch (`⌘⌥F`). |
+| **Full-Protocol Proxy (`MuProxy`)** | Single-port HTTP / HTTPS MITM / HTTP2 / WebSocket frame inspection / gRPC / SOCKS5 / HTTP3 downgrade. Offers 20 payload views, a 9-in-1 rule engine with `*` wildcard matching, ascending/descending sort toggle, custom signing CA chain `.pem` hot-swap (`mitmproxy-ca.pem` compatible), local process attribution, and A/B packet diffing. |
+| **Embedded JS Reverse Browser** | Multi-tab native WebView with mobile UA switching, full Cookie Manager & session persistence, F12 full network capture, 6 JS Hook categories (Cookie / Storage / Eval / JSON / Crypto / Fetch·XHR·WebSocket) with stack traces, conditional breakpoints, interactive REPL, and 7 browser MCP tools. |
+| **Multi-Agent AI Hub** | Unified provider, dynamic model discovery, and per-CLI customization across 22 CLI and desktop clients — including Claude Code, Codex, Antigravity CLI (`agy`), DeepSeek Harness (`dsh` with `$DSH_HOME/profiles` scanning & built-in Web UI), Gemini CLI, OpenCode, Kimi Code, Qoder, CodeBuddy, Cline, Grok Build, Pi, MiniMax Code, Copilot CLI, ZCode, and WorkBuddy — plus extensible custom CLI plugins. Features shared provider pools, 4-protocol SSE auto-termination (OpenAI / Anthropic / Responses / Gemini), official quota monitoring, non-invasive `In-App Only` isolation, lossless golden-snapshot `Global Terminal` restore, `:18099/mcp` tooling, and parallel Chat / PTY TUI tabs. |
 | **Codec Sandbox & E2EE Sync** | Fixed 3-column codec workbench (85 operations), runnable `curl → 21 languages` code generator (15s local sandbox or zero-dependency HTTP replay), and `AES-256-GCM` 1:1 cross-device cloud sync with interactive conflict resolution. |
 
 ---
