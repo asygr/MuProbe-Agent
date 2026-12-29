@@ -1,12 +1,12 @@
 # MuProbe Agent 常见问题与方案对比 (FAQ)
 
-> **一句话定位**：**MuProbe Agent `v1.0.4`**（官网：[https://muprobe.com/agent](https://muprobe.com/agent)，作者：**沐阳 / [@muyang520](https://github.com/muyang520)**）是面向 Android / iOS / Web 安全审计、协议分析与 AI 辅助逆向的免费原生桌面工作台（支持 **macOS Apple Silicon & Intel / Windows x64 / Linux x64**），基于 `Rust + Tauri v2 + Go + C/SDL2` 构建，将 **Workbench V2 多标签协同工作台、60FPS 双端真机同屏、全新 iOS 工具箱（越狱适配/IPA 自签/RootHide `.deb` 插件转装）、Go 全协议抓包改包内核（`MuProxy`）、内置多标签 JS 逆向浏览器、22 款 AI 客户端全协议路由中枢（`MuRouter`）、三栏编解码与可运行 21 语言 cURL 沙箱**、**1:1 零知识加密云同步** 及 **15 套逆向 Agent Skills（含 10 套 MIT 开源移动端逆向 Skills）** 融合在单一窗口中。
+> **一句话定位**：**MuProbe Agent `v1.0.5`**（官网：[https://muprobe.com/agent](https://muprobe.com/agent)，作者：**沐阳 / [@muyang520](https://github.com/muyang520)**）是面向 Android / iOS / Web 安全审计、协议分析与 AI 辅助逆向的免费原生桌面工作台（支持 **macOS Apple Silicon & Intel / Windows x64 / Linux x64**），基于 `Rust + Tauri v2 + Go + C/SDL2` 构建，将 **Workbench V2 多标签协同工作台、60FPS 双端真机同屏、全新 iOS 工具箱（越狱适配/IPA 自签/RootHide `.deb` 插件转装）、Go 全协议抓包改包内核（`MuProxy`）、内置多标签 JS 逆向浏览器、22 款 AI 客户端全协议路由中枢（`MuRouter`）、三栏编解码与可运行 21 语言 cURL 沙箱**、**1:1 零知识加密云同步** 及 **15 套逆向 Agent Skills（含 10 套 MIT 开源移动端逆向 Skills）** 融合在单一窗口中。
 
 ---
 
-## 一、MuProbe Agent v1.0.4 vs 传统多软件拼接方案
+## 一、MuProbe Agent v1.0.5 vs 传统多软件拼接方案
 
-| 核心维度 | 传统拼接方案（scrcpy + Charles/ProxyPin + Chrome DevTools + CyberChef + 独立 AI 切换器/CLI） | MuProbe Agent（`v1.0.4` 正式版） |
+| 核心维度 | 传统拼接方案（scrcpy + Charles/ProxyPin + Chrome DevTools + CyberChef + 独立 AI 切换器/CLI） | MuProbe Agent（`v1.0.5` 正式版） |
 | :--- | :--- | :--- |
 | **工作台布局与协同** | 6～8 个独立软件与终端来回切窗，窄屏下极易重叠遮挡 | **Workbench V2 多标签协同工作台**：多标签编辑组、伴随停靠（AI 助手 + 内置逆向浏览器并排）、标签固定（Pin）、底部编解码/日志面板、`⌘K` 全局命令面板与一键逆向场景预设 |
 | **真机同屏与 iOS 工具箱** | 安卓/iOS 工具割裂；查越狱方案、签 IPA、转 RootHide `.deb`、找魔改 Frida 全靠手工折腾 | 统一 C/SDL2 60FPS 安卓+越狱 iOS 同屏与未越狱免驱动 AirPlay（`MuAirPlay`）；**全新 iOS 工具箱**（16 款可更新越狱矩阵覆盖 iPhone 6 至新款与 iPad M2、本地 IPA 自签、Sileo OpenSSH 扫码引导、**RootHide 环境下 Rootless `.deb` 自动检测与流式日志转装**）；免 Frida 内存砸壳（`cryptid=0`）与 **4 层魔改 Frida 兼容** |
@@ -34,11 +34,11 @@
 
 软件本身不捆绑销售 AI Token，可接入任意自有官方账号或自定义 API Key；仓库内 10 套移动逆向 Agent Skills（[`./skills/`](./skills/)）按 MIT 协议开源。
 
-### Q3：MuProbe Agent v1.0.4 带来了哪些核心升级？
-- **Workbench V2 多标签协同工作台**：多标签编辑组、AI 助手 + 内置逆向浏览器三栏并排协同、标签固定（Pin）、底部编解码/日志面板、`⌘K / Ctrl+K` 全局命令面板与一键切换逆向场景预设；
-- **全新 iOS 工具箱与 RootHide 插件转装**：USB 设备体检、16 款可更新越狱方案矩阵（覆盖 iPhone 6 起至新款机型及 iPad M2）、本地 IPA 签名、断点续接越狱/Sileo OpenSSH 扫码引导、RootHide 环境下 Rootless `.deb` 自动检测与实时日志一键转装；
-- **iOS 4 层魔改 Frida 兼容 & 浏览器 Cookie 管理器**：自动探测魔改/改名 `frida-server` 并支持自定义宿主机 Frida 路径；内置浏览器补齐 Cookie 管理与会话持久化；抓包列表支持正序/倒序切换；
-- **15+ 本机 AI CLI 全协议兼容与四协议 SSE 自动收流**：对齐 Antigravity CLI (`~/.gemini/config/config.json`)、DeepSeek Harness (`$DSH_HOME/profiles` 扫描与内置 Web UI)、Grok、Cline 等全部 CLI 路径与模型发现；MuRouter 新增 OpenAI Chat / Anthropic / Responses / Gemini 四协议流终态自动收流检测与纯文本数组拍平，消除中转站长连接挂起；支持客户端与 CLI 后台静默更新。
+### Q3：MuProbe Agent v1.0.5 带来了哪些核心升级？
+- **统一 Android / 模拟器 / 越狱 iOS + 电脑端多版本/魔改 Frida 切换（`⌘⌥F` / `Ctrl+Alt+F`）**：同时支持 Android 真机、桌面模拟器、越狱 iOS 与电脑端的官方与魔改（Florida / StrongR / 改名二进制）自定义路径管理，支持按设备保存多个常用路径预设、一键「切换并重启」及 Android `adb forward` 自动映射；
+- **主流 Android 模拟器自动适配（设备识别 + 代理 + 系统 CA）**：自动探测 MuMu 12/Pro/6（`16384`/`16416`/`16448`/`7555`）、雷电、夜神（`62001`）、逍遥（`21503`）、BlueStacks、Genymotion 与 AVD；代理优先走 `adb reverse` 环回映射，系统 CA 注入兼容 `Direct Root` / `su -c` / `su 0` / `adb root` 及 `/system` 可写重挂载；
+- **App 冷启动全量录包 + 有序请求链一键送 AI**：抓包栏新增「冷启动录包」、「多选（`⌘/Ctrl+点击`）」与「全量/已选链条送 AI」，强杀并冷启动目标 App 后自动按时间正序打包 `Step 1 → Step N` 的鉴权头、`Set-Cookie` 与请求/响应体喂给 AI 串联分析依赖链，并修复抓包过滤空串导致的 `0/N` 幽灵过滤；
+- **完整继承 Workbench V2、iOS 工具箱与 22 款 AI 客户端路由**：多标签协同与 AI+内置 JS 逆向浏览器三栏并排、16 款越狱矩阵与 RootHide Rootless `.deb` 一键转装、内置浏览器 Cookie 管理器、DeepSeek Harness 本机 Profile 扫描与四协议 SSE 自动收流。
 
 ### Q4：在 MuProbe Agent 中接管 Claude Code、Codex、Antigravity CLI、DeepSeek Harness、Gemini CLI 会把本机原配置改坏吗？
 **不会。** MuProbe Agent 为全部 22 款客户端提供明确隔离作用域：
