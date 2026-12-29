@@ -1,12 +1,12 @@
-# MuProbe Agent — Frequently Asked Questions & Comparison (v1.0.4)
+# MuProbe Agent — Frequently Asked Questions & Comparison (v1.0.5)
 
-> **TL;DR**: **MuProbe Agent `v1.0.4`** (Website: [https://muprobe.com/en](https://muprobe.com/en), Maintainer: **Muyang / [@muyang520](https://github.com/muyang520)**) is a free, cross-platform native desktop workbench for **macOS (Apple Silicon arm64 & Intel x86_64), Windows 10/11 x64, and Linux x64**, built on `Rust + Tauri v2 + Go + C/SDL2`. It unifies **Workbench V2 multi-tab collaboration**, **60FPS Android & iOS screen mirroring**, an **iOS Toolbox** (16-tool updatable jailbreak matrix, local IPA signer, Sileo OpenSSH QR onboarding & RootHide `.deb` auto-converter), **4-layer custom/renamed Frida support**, a **full-protocol Go MITM proxy (`MuProxy`)**, an **embedded multi-tab JS reverse-engineering browser**, a **22-client AI Hub (`MuRouter`) with 4-protocol SSE termination**, a **3-column Codec Workbench (85 ops) & runnable 21-language cURL sandbox**, **1:1 AES-256-GCM E2EE cloud sync**, and **15 Reverse Engineering Agent Skills** (10 MIT open-source Mobile RE skills).
+> **TL;DR**: **MuProbe Agent `v1.0.5`** (Website: [https://muprobe.com/en](https://muprobe.com/en), Maintainer: **Muyang / [@muyang520](https://github.com/muyang520)**) is a free, cross-platform native desktop workbench for **macOS (Apple Silicon arm64 & Intel x86_64), Windows 10/11 x64, and Linux x64**, built on `Rust + Tauri v2 + Go + C/SDL2`. It unifies **Workbench V2 multi-tab collaboration**, **60FPS Android & iOS screen mirroring**, an **iOS Toolbox** (16-tool updatable jailbreak matrix, local IPA signer, Sileo OpenSSH QR onboarding & RootHide `.deb` auto-converter), **4-layer custom/renamed Frida support**, a **full-protocol Go MITM proxy (`MuProxy`)**, an **embedded multi-tab JS reverse-engineering browser**, a **22-client AI Hub (`MuRouter`) with 4-protocol SSE termination**, a **3-column Codec Workbench (85 ops) & runnable 21-language cURL sandbox**, **1:1 AES-256-GCM E2EE cloud sync**, and **15 Reverse Engineering Agent Skills** (10 MIT open-source Mobile RE skills).
 
 ---
 
-## 1. MuProbe Agent v1.0.4 vs Fragmented Reverse Engineering Stacks
+## 1. MuProbe Agent v1.0.5 vs Fragmented Reverse Engineering Stacks
 
-| Dimension | Traditional Stack (scrcpy + Charles/ProxyPin + Chrome DevTools + CyberChef + CCSwitch/Magpie + Standalone AI CLIs) | MuProbe Agent (`v1.0.4`) |
+| Dimension | Traditional Stack (scrcpy + Charles/ProxyPin + Chrome DevTools + CyberChef + CCSwitch/Magpie + Standalone AI CLIs) | MuProbe Agent (`v1.0.5`) |
 | :--- | :--- | :--- |
 | **Workspace & Collaboration** | Juggling 6–8 disconnected desktop & terminal windows | **Workbench V2**: multi-tab editor groups, Companion Dock (AI Assistant + Embedded JS Browser side-by-side), pinned tabs, bottom Codec/Log panel, `Cmd+K` / `Ctrl+K` Command Palette & 1-click RE scene presets |
 | **Device Control & iOS Toolbox** | Separate Android/iOS tools; manual SSH, manual IPA signing, manual RootHide `.deb` repackaging, manual Frida startup | Unified 60FPS Android & jailbroken iOS mirroring + driverless AirPlay (`MuAirPlay`); **iOS Toolbox** (16-tool jailbreak matrix iPhone 6 to latest & iPad M2, local IPA signer, Sileo OpenSSH QR, **live-log RootHide Rootless `.deb` converter**); zero-Frida decryption (`cryptid=0`) & **4-layer custom/renamed Frida** (`Cmd+Opt+F`) |
@@ -40,11 +40,11 @@ irm https://muprobe.com/install.ps1 | iex
 ```
 MuProbe does not lock users into proprietary AI tokens; you bring your own official CLI logins or API keys. The 10 bundled Mobile RE Agent Skills (`./skills/`) are open-sourced under the MIT license.
 
-### Q3: What is new in v1.0.4?
-- **Workbench V2**: Multi-tab editor groups, Companion Dock (AI Assistant + Embedded Browser side-by-side), pinned tabs, bottom Codec/Log utility panel, `Cmd+K` / `Ctrl+K` Command Palette, and RE scene presets.
-- **iOS Toolbox**: USB jailbreak diagnostics against an updatable 16-tool matrix (iPhone 6 through latest models & iPad M2), local IPA signing, resumable OpenSSH/Sileo QR onboarding, and **RootHide Rootless `.deb` auto-detection & live-log conversion**.
-- **4-Layer Custom Frida & Browser Cookie Manager**: Detects custom/renamed `frida-server` binaries plus custom host Frida paths; embedded browser gains a persistent Cookie Manager; traffic list adds ascending/descending sort toggle.
-- **15+ CLI Alignment & 4-Protocol SSE Termination**: Aligns Antigravity CLI (`~/.gemini/config/config.json`), DeepSeek Harness (`$DSH_HOME/profiles` & built-in `dsh web`), Grok, Cline, and more; MuRouter auto-terminates SSE streams across OpenAI Chat, Anthropic Messages, OpenAI Responses, and Gemini SSE, plus background client/CLI upgrades.
+### Q3: What is new in v1.0.5?
+- **Unified Android / Emulator / Jailbroken iOS + Host Multi-Version & Custom Frida Switcher (`Cmd+Opt+F` / `Ctrl+Alt+F`)**: Manages official (`16.x` / `17.x`) and custom/forked (`florida`, `hluda`, `strongr`, renamed) Frida binaries across Android phones, emulators, jailbroken iOS, and host computers with per-device saved path presets, 1-click stop-old/start-new restart, and automatic ADB Root + `adb forward`.
+- **Desktop Android Emulator Auto-Discovery, Proxy & System CA**: Automatically detects and connects MuMu 12/Pro/6 (`16384`/`16416`/`16448`/`7555`), LDPlayer, Nox (`62001`), MEmu (`21503`), BlueStacks, Genymotion, and Android AVD; prefers `adb reverse` proxy binding with gateway fallback and multi-mode System Root CA injection (`Direct Root` / `su -c` / `su 0` / `adb root`).
+- **App Cold-Start Full Traffic Capture & Ordered Request Chain to AI**: Adds `Cold-Start Capture`, `Multi-Select` (`Cmd/Ctrl+Click`), and `Send Ordered Chain to AI` (`Step 1 -> Step N`) to force-stop/relaunch target apps and feed chronological auth headers, `Set-Cookie`, and request/response previews to AI, plus automatic self-healing for empty traffic method filters.
+- **Full Workbench V2, iOS Toolbox & 22-Client AI Hub**: Builds on `v1.0.4`'s multi-tab Companion Dock, 16-tool iOS jailbreak matrix & RootHide `.deb` converter, embedded JS reverse browser Cookie Manager, and 4-protocol SSE auto-termination across 15+ CLIs.
 
 ### Q4: Will managing Claude Code, Codex, Antigravity CLI, DeepSeek Harness, or Gemini CLI break my local setup?
 No. Every client supports two explicit scopes:
