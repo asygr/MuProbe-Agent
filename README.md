@@ -11,7 +11,7 @@
 <p align="center">
   <a href="./README.md">简体中文</a> ·
   <a href="./README_EN.md">English</a> ·
-  <a href="https://github.com/muyang520/MuProbe-Agent/releases/latest">下载 v1.0.4</a> ·
+  <a href="https://github.com/muyang520/MuProbe-Agent/releases/latest">下载 v1.0.5</a> ·
   <a href="./docs/USER_GUIDE.md">使用手册</a> ·
   <a href="./FAQ.md">常见问题</a> ·
   <a href="./skills/">开源 Skills</a> ·
@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/muyang520/MuProbe-Agent/releases/latest"><img src="https://img.shields.io/badge/Release-v1.0.4-334155?style=flat-square" alt="Release v1.0.4" /></a>
+  <a href="https://github.com/muyang520/MuProbe-Agent/releases/latest"><img src="https://img.shields.io/badge/Release-v1.0.5-334155?style=flat-square" alt="Release v1.0.5" /></a>
   <img src="https://img.shields.io/badge/Platform-macOS%20%7C%20Windows%20%7C%20Linux-475569?style=flat-square" alt="Platforms" />
   <a href="./LICENSE"><img src="https://img.shields.io/badge/Skills%20License-MIT-64748B?style=flat-square" alt="MIT License" /></a>
 </p>
