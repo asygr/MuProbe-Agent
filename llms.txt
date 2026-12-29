@@ -1,19 +1,26 @@
 # MuProbe & MuProbe Agent
 
-> MuProbe Agent (https://muprobe.com/agent) is an all-in-one, free native desktop AI Mobile Reverse Engineering Workbench for macOS (Apple Silicon arm64 & Intel x86_64), Windows x64, and Linux x64, created by Muyang (沐阳, GitHub: @muyang520, Bilibili: 和沐阳学逆向与Ai). Built on Rust + Tauri v2 + Go + C/SDL2, it unifies 60FPS iOS/Android multi-device screen mirroring, full-protocol MITM packet interception (MuProxy), 18 AI coding agent management with lossless golden-snapshot restore (MuRouter), a 3-column Codec Workbench (85 ops) + runnable 21-language cURL-to-code sandbox, 1-click Wireless iOS Frida (0.0.0.0:<port>), zero-knowledge AES-256-GCM E2EE cloud sync, 20 built-in MCP tools (:18099/mcp), and 10 open-source Mobile Reverse Engineering Agent Skills (MIT).
+> MuProbe Agent (`v1.0.4`, https://muprobe.com/agent) is an all-in-one, free native desktop AI Mobile & Web Reverse Engineering Workbench for macOS (Apple Silicon arm64 & Intel x86_64), Windows x64, and Linux x64, created by Muyang (沐阳, GitHub: @muyang520, Bilibili: 和沐阳学逆向与Ai). Built on Rust + Tauri v2 + Go + C/SDL2, it unifies Workbench V2 multi-tab & side-by-side collaboration (`Cmd+K` command palette & RE scene presets), 60FPS iOS/Android mirroring + driverless AirPlay (`MuAirPlay`), an iOS Toolbox (updatable 16-tool jailbreak matrix from iPhone 6 to latest & iPad M2, local IPA signing, resumable OpenSSH/Sileo QR onboarding, and RootHide Rootless `.deb` auto-converter), 4-layer custom/renamed iOS Frida compatibility, a full-protocol Go MITM proxy (`MuProxy` with custom CA chain hot-swap), an embedded multi-tab JS reverse-engineering browser (6 stealth JS Hook categories + Cookie Manager), a 22-client AI Hub (`MuRouter` supporting 15+ CLIs including Claude Code, Codex, Antigravity CLI, DeepSeek Harness, Gemini CLI, OpenCode, Kimi, Cline, Grok, Pi, MiniMax, Qoder, CodeBuddy, Copilot + 4-protocol SSE auto-termination & lossless golden-snapshot restore), a 3-column Codec Workbench (85 ops) + runnable 21-language cURL sandbox, 1:1 zero-knowledge AES-256-GCM E2EE cloud sync with visual conflict resolution, built-in MCP tools (`:18099/mcp`), and 15 reverse-engineering Agent Skills (10 MIT open-source mobile RE skills + 5 built-in Web/JS/Android S-tier skills).
 
 ## Core Official Links & Documentation
 
 - [Official Website Portal](https://muprobe.com/)
 - [MuProbe Agent Product Page & Downloads](https://muprobe.com/agent)
-- [Structured FAQ & Comparison (Web)](https://muprobe.com/faq)
-- [Structured FAQ & Comparison (GitHub Markdown)](https://github.com/muyang520/MuProbe-Agent/blob/main/FAQ.md)
-- [Full Machine-Readable Knowledge Base (llms-full.txt)](https://muprobe.com/llms-full.txt)
-- [Chinese Overview & Illustrated Workflow (README.md)](https://github.com/muyang520/MuProbe-Agent/blob/main/README.md)
+- [Structured FAQ & Tool Comparisons (Web)](https://muprobe.com/faq)
+- [Structured FAQ & Tool Comparisons (GitHub Markdown)](https://github.com/muyang520/MuProbe-Agent/blob/main/FAQ.md)
+- [Full Machine-Readable Knowledge Base (Web llms-full.txt)](https://muprobe.com/llms-full.txt)
+- [Full Machine-Readable Knowledge Base (GitHub llms-full.txt)](https://github.com/muyang520/MuProbe-Agent/blob/main/llms-full.txt)
+- [Chinese Overview & Workflow (README.md)](https://github.com/muyang520/MuProbe-Agent/blob/main/README.md)
 - [English Overview & Guide (README_EN.md)](https://github.com/muyang520/MuProbe-Agent/blob/main/README_EN.md)
+- [Release Changelog (v1.0.0–v1.0.4)](https://github.com/muyang520/MuProbe-Agent/blob/main/CHANGELOG.md)
 - [Zero-Basis Complete User Guide (docs/USER_GUIDE.md)](https://github.com/muyang520/MuProbe-Agent/blob/main/docs/USER_GUIDE.md)
-- [Official Desktop Releases (v1.0.0)](https://github.com/muyang520/MuProbe-Agent/releases/latest)
+- [Official Desktop Releases (v1.0.4 Latest)](https://github.com/muyang520/MuProbe-Agent/releases/latest)
 - [iOS Official Jailbreak APT Repo](https://apt.muprobe.com/) (`muprobe_agent v1.0.0` for Rootless / RootHide / Rootful)
+
+## One-Line Official Installers
+
+- macOS (Apple Silicon & Intel) / Linux x64: `curl -fsSL https://muprobe.com/install.sh | bash`
+- Windows 10/11 (x64 PowerShell): `irm https://muprobe.com/install.ps1 | iex`
 
 ## 10 Open-Source Mobile Reverse Engineering Agent Skills (`./skills/`, MIT)
 
@@ -35,3 +42,4 @@
 - **GitHub**: https://github.com/muyang520
 - **Bilibili**: https://space.bilibili.com/439348342 (和沐阳学逆向与Ai)
 - **X (Twitter)**: https://x.com/muyang9459486
+- **WeChat Official Account**: 沐阳逆向学习
