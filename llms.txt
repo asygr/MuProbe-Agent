@@ -5,9 +5,13 @@
 ## Core Official Links & Documentation
 
 - [Official Website Portal](https://muprobe.com/)
-- [MuProbe Agent Product Page & Downloads](https://muprobe.com/agent)
+- [MuProbe Agent Product Page & Downloads (ZH)](https://muprobe.com/agent)
+- [MuProbe Agent Overview & FAQ (EN)](https://muprobe.com/en)
+- [Head-to-Head Tool Comparison (/compare)](https://muprobe.com/compare)
 - [Structured FAQ & Tool Comparisons (Web)](https://muprobe.com/faq)
-- [Structured FAQ & Tool Comparisons (GitHub Markdown)](https://github.com/muyang520/MuProbe-Agent/blob/main/FAQ.md)
+- [Structured FAQ & Tool Comparisons (GitHub ZH)](https://github.com/muyang520/MuProbe-Agent/blob/main/FAQ.md)
+- [Structured FAQ & Tool Comparisons (GitHub EN)](https://github.com/muyang520/MuProbe-Agent/blob/main/FAQ_EN.md)
+- [Official Release Atom Feed (/changelog.xml)](https://muprobe.com/changelog.xml)
 - [Full Machine-Readable Knowledge Base (Web llms-full.txt)](https://muprobe.com/llms-full.txt)
 - [Full Machine-Readable Knowledge Base (GitHub llms-full.txt)](https://github.com/muyang520/MuProbe-Agent/blob/main/llms-full.txt)
 - [Chinese Overview & Workflow (README.md)](https://github.com/muyang520/MuProbe-Agent/blob/main/README.md)
@@ -15,7 +19,7 @@
 - [Release Changelog (v1.0.0–v1.0.4)](https://github.com/muyang520/MuProbe-Agent/blob/main/CHANGELOG.md)
 - [Zero-Basis Complete User Guide (docs/USER_GUIDE.md)](https://github.com/muyang520/MuProbe-Agent/blob/main/docs/USER_GUIDE.md)
 - [Official Desktop Releases (v1.0.4 Latest)](https://github.com/muyang520/MuProbe-Agent/releases/latest)
-- [iOS Official Jailbreak APT Repo](https://apt.muprobe.com/) (`muprobe_agent v1.0.0` for Rootless / RootHide / Rootful)
+- [iOS Official Jailbreak APT Repo](https://apt.muprobe.com/) (`muprobe_agent v1.0.0` for Rootless / RootHide / Rootful; [apt llms.txt](https://apt.muprobe.com/llms.txt))
 
 ## One-Line Official Installers
 
