@@ -5,6 +5,22 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [1.0.4] - 2026-12-29
+
+**MuProbe Agent v1.0.4** 带来全新 **Workbench V2 多标签协同工作台**、**iOS 工具箱（越狱适配、IPA 签名与 RootHide 插件转装）**、**iOS 4 层魔改 Frida 兼容**，并全面完成 **15 款 AI CLI 全协议中转路由、模型发现、SSE 自动收流与无损回切** 三端深度打磨。
+
+### 新增功能
+- **Workbench V2 多标签协同工作台**：全新多标签编辑组与伴随停靠（Companion Dock）布局，支持 AI 助手与内置浏览器、设备管理、抓包工作台同屏并行协作；新增标签固定（Pin）、`⌘K / Ctrl+K` 全局命令面板、逆向场景预设、底部辅助面板与防挤压宽度自适应，并优化侧栏导航顺序。
+- **全新 iOS 工具箱与 RootHide 插件转装**：整合 USB 真机越狱检测与可更新越狱方案矩阵（覆盖 iPhone 6 起多代机型及 iPad M2），支持本地 IPA 签名安装、可断点续接的越狱与 OpenSSH 引导（含 Sileo OpenSSH 二维码快捷安装），以及 RootHide 环境下 Rootless `.deb` 插件自动识别与流式日志一键转装。
+- **DeepSeek Harness 本机 Profile 扫描与内置 Web UI 联动**：自动扫描 `$DSH_HOME/profiles/` 下的本机 Profile（保留自定义插件与规则），支持在 Chat 中按需继承并在内置浏览器中联动原生 `dsh web` 界面。
+- **iOS 4 层魔改 Frida 兼容与内置浏览器 Cookie 管理**：支持探测与拉起魔改/改名 `frida-server` 以及自定义宿主机 Frida 路径；内置浏览器新增完整 Cookie 管理器与会话持久化；抓包列表新增正序/倒序切换（默认正序）。
+
+### 性能优化与问题修复
+- **全量 AI CLI 中转协议对齐与四协议 SSE 自动收流**：对齐 Antigravity CLI (`~/.gemini/config/config.json`)、DeepSeek Harness、Grok、Cline 等 15 款 CLI 的配置路径、模型动态发现与专属定制面板；MuRouter 新增 OpenAI Chat / Anthropic Messages / OpenAI Responses / Gemini SSE 四协议流终态自动收流检测，并自动兼容仅纯文本数组消息结构，彻底解决部分中转站长连接挂起、转圈与无输出问题；关闭接管时完整无损还原宿主机原配置。
+- **更新器多路加速与后台任务支持**：客户端与 CLI 更新全面支持后台静默下载（关闭页面不中断），更新包下载采用并发分片加速；启动阶段自动预初始化 CLI 检测状态；修复部分场景下开启本机代理后网络不通的问题。
+
+---
+
 ## [1.0.3] - 2026-12-28
 
 **MuProbe Agent v1.0.3** 全面升级**多端一比一加密云同步与冲突决策中心**、**AI 供应源全池统一调度与官方账号额度监控**、**可扩展自定义 CLI 插件体系**，并彻底根治 Windows 启动卡顿、多轮对话记忆及多款 CLI 隔离兼容性问题。
