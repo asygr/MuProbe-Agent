@@ -5,6 +5,21 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [1.0.5] - 2026-12-29
+
+**MuProbe Agent v1.0.5** 重点落地社区反馈高频需求：**统一 Android / 模拟器 / 越狱 iOS 与电脑端多版本及魔改 Frida 自定义路径管理**、**主流桌面模拟器自动发现与代理/系统 CA 适配**、**App 冷启动全量录包与有序请求链一键送 AI**，并修复抓包过滤空串导致的 `0/N` 显示异常。
+
+### 新增功能
+- **统一 Android / 模拟器 / 越狱 iOS + 电脑端多版本/魔改 Frida 路径管理（`⌘⌥F` / `Ctrl+Alt+F`）**：全面打通 Android 真机、桌面模拟器、越狱 iOS 与电脑端的 Frida 管理；支持按设备保存多个官方或魔改（Florida / StrongR / 改名二进制）自定义路径预设（`存为常用` / 一键删除），点选预设即可自动停止旧进程并「切换并重启」新路径；Android / 模拟器自动探测 Root 方式（`Direct Root` / `su -c` / `su 0` / `adb root`）并自动配置 `adb forward` 映射；设备管理页 Android 卡片与列表新增 `Frida` 快捷入口。
+- **主流 Android 模拟器自动发现、代理绑定与系统 CA 注入**：自动探测并接入 MuMu 12/Pro/6（`16384`/`16416`/`16448`/`7555`）、雷电（`5555`/`5557`/`emulator-*`）、夜神（`62001`/`62025`）、逍遥（`21503`）、BlueStacks、Genymotion 与 Android AVD；模拟器代理优先走 `adb reverse`（失败自动探测 `10.0.2.2` / 局域网回退）避免 NAT 丢包；系统 CA 注入兼容 `Direct Root` / `su -c` / `su 0` / `adb root` 及 `/system` 可写重挂载与 Android 14+ APEX tmpfs。
+- **App 冷启动全量录包与有序请求链一键送 AI**：抓包工具栏新增「冷启动录包」、「多选」（支持 `⌘/Ctrl + 点击`）与「全量/已选链条送 AI」；支持选择在线真机/模拟器与目标包名自动强杀并冷启动 App、实时展示录制计数条、一键「停止并按序送 AI」，按时间正序自动打包 `Step 1 → Step N` 的关键鉴权头、`Set-Cookie` 与请求/响应体预览，辅助 AI 串联分析多步登录与签名依赖链路。
+
+### 问题修复
+- **修复抓包 `0/N` 幽灵过滤问题**：在 SQLite 读写层与前端状态同步层对 `traffic_method_filter` 实施自动规范化自愈，历史/云同步残留空串自动修正为 `"ALL"` 并持久化；点击「清空所有筛选条件」同步重置并落库；空列表状态清晰展示当前生效的过滤条件。
+- **优化模拟器 `adb reverse` 归属与冷启动录包稳定性**：多台 Android 设备同时在线时，来自环回 `adb reverse` 的 `okhttp` / `Dalvik` API 流量准确归属到在线的本地模拟器/USB 设备，不再拆分到通用 `Android`；冷启动录包启动时自动切回实时会话、清理残留筛选并直接从原始实时流统计报文。
+
+---
+
 ## [1.0.4] - 2026-12-29
 
 **MuProbe Agent v1.0.4** 带来全新 **Workbench V2 多标签协同工作台**、**iOS 工具箱（越狱适配、IPA 签名与 RootHide 插件转装）**、**iOS 4 层魔改 Frida 兼容**，并全面完成 **15 款 AI CLI 全协议中转路由、模型发现、SSE 自动收流与无损回切** 三端深度打磨。
