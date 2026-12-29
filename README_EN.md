@@ -13,7 +13,9 @@
   <a href="./README.md">简体中文</a> ·
   <a href="https://github.com/muyang520/MuProbe-Agent/releases/latest">Download v1.0.4</a> ·
   <a href="./docs/USER_GUIDE.md">User Guide (ZH)</a> ·
-  <a href="./FAQ.md">FAQ</a> ·
+  <a href="./FAQ_EN.md">FAQ (EN)</a> ·
+  <a href="./FAQ.md">FAQ (ZH)</a> ·
+  <a href="https://muprobe.com/compare">Compare</a> ·
   <a href="./skills/">Open-Source Skills</a> ·
   <a href="./CHANGELOG.md">Changelog</a> ·
   <a href="https://muprobe.com">Website</a>
