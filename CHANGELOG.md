@@ -5,6 +5,21 @@ This project adheres to [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [1.0.6] - 2026-12-30
+
+**MuProbe Agent v1.0.6** 重磅推出 **JADX + IDA 级原生反编译工作台**、**抓包重放前置加密与签名 Hook 引擎**、**DeepSeek Harness 桌面版（`0.2.x` & `0.4.x`）全栈适配**，并彻底重写**三端自动更新热替换引擎**以根治 Windows 中文路径/跨盘符更新失败与重启异常问题。
+
+### 新增功能
+- **JADX + IDA 级 APK / IPA / SO / Mach-O 反编译工作台**：全面升级原生反编译体验，支持直接拖入本地 APK / IPA / `.so` / Mach-O 文件打开与 APK `.so` 列表双击直入；完整对齐 IDA / JADX 核心交互与快捷键：`X` 弹窗交叉引用跳转直达调用行并补齐 Mach-O `__cfstring` 字符串间接引用、`N` 在光标处精准重命名且保留完整交叉引用、`/` 添加注释、`Tab` / `Space` 快速切换伪 C / 汇编 / CFG 流程图、支持标签页右键批量关闭并屏蔽中文输入法下的快捷键误触。
+- **抓包重放前置加密与签名 Hook 引擎**：支持为抓包改包与重放请求配置前置 JS / Python 加密与签名脚本，自动在发包前完成参数加密、签名计算与 Header / Body 动态改写，并支持从反编译视图一键联动新建签名 Hook。
+- **DeepSeek Harness (`DSH`) 桌面版（`0.2.x` & `0.4.x`）全链路支持**：三端自动发现官方 `DeepSeek Harness` 桌面客户端及其内置 CLI 运行时（未单独安装 CLI 也可直接使用）；同步写入并无损还原 `profiles/{headless,web,desktop}/cordis.patch.yml` 与 `0.4.0+` 顶层 `$DSH_HOME/cordis.patch.yml`，同步 `MCP` 挂载、模型列表与 `.credentials.yaml` 凭证；修复尝试以 `desktop` Profile 启动 Web UI 报错的问题，并强制保持 Unix 凭据文件 `0600` 权限，彻底消除 DSH `0.4.0+` 启动权限校验失败。
+
+### 问题修复
+- **重写三端自动更新热替换引擎（根治 Windows 中文路径/跨盘符自动更新失败）**：Windows 废弃 GBK 编码易乱码卡死的 `.cmd` 批处理，改为脱离父进程的 **UTF-8-BOM 纯 `.NET` PowerShell 热替换脚本**，原生兼容任意中文用户名、中文/空格/括号安装目录与跨盘符（如 `C:` → `D:`）覆盖；替换前自动清理目录内残留辅助进程（如 `adb.exe` / `muproxy-core.exe`），带 30 次重试上限与自动回滚，若遇权限或安全软件拦截将弹出明确提示并自动用资源管理器定位已下载的新版本。
+- **macOS / Linux 自动更新加固与缓存可见性提升**：macOS 新增 Gatekeeper **App Translocation** 只读路径检测（自动安装至 `/Applications/MuProbeAgent.app`）并跳过 `__MACOSX` 干扰目录；Linux 升级为同目录原子替换并优先匹配顶层主程序；三端更新进度条新增「更新目录」一键直达与缓存路径展示，全程落盘 `~/.muscrcpy/updates/apply_update.log` 并在更新成功后自动清理旧缓存。
+
+---
+
 ## [1.0.5] - 2026-12-29
 
 **MuProbe Agent v1.0.5** 重点落地社区反馈高频需求：**统一 Android / 模拟器 / 越狱 iOS 与电脑端多版本及魔改 Frida 自定义路径管理**、**主流桌面模拟器自动发现与代理/系统 CA 适配**、**App 冷启动全量录包与有序请求链一键送 AI**，并修复抓包过滤空串导致的 `0/N` 显示异常。
